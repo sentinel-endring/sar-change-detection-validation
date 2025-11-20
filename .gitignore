@@ -1,0 +1,71 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+venv/
+env/
+ENV/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Output directories
+outputs/
+*.tif
+*.tiff
+*.nc
+*.h5
+*.hdf5
+
+# Keep directory structure but ignore contents
+!outputs/.gitkeep
+!outputs/preprocessed_data/.gitkeep
+!outputs/preprocessed_data/medians/.gitkeep
+!outputs/validation_results/.gitkeep
+!outputs/validation_results/metrics/.gitkeep
+!outputs/validation_results/plots/.gitkeep
+!outputs/validation_results/rasters/.gitkeep
+
+# Data files (keep directory but not actual data)
+data/ground_truth/*.geojson
+data/ground_truth/*.json
+!data/ground_truth/.gitkeep
+!data/ground_truth/README.md
+
+# CSV results (optional - commit if you want to share results)
+# outputs/validation_results/metrics/*.csv
+
+# Logs
+*.log
+
+# Jupyter Notebooks (optional)
+.ipynb_checkpoints/
+*.ipynb
+
+# OpenEO credentials (IMPORTANT - never commit!)
+.openeo-*
+credentials.json
+*.token
